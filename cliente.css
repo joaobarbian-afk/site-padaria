@@ -1,0 +1,129 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Fundo com cores de pão assado */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #f3d2a2, #d9a066, #b87333);
+    min-height: 100vh;
+}
+
+/* Container principal */
+.container {
+    width: 95%;
+    max-width: 1200px;
+    margin: 30px auto;
+    text-align: center;
+}
+
+/* Título */
+h1 {
+    margin-bottom: 10px;
+    font-size: 34px;
+    color: #5a2e0c;
+}
+
+/* Usuário */
+#usuario {
+    margin-bottom: 20px;
+    font-size: 16px;
+    color: #5a2e0c;
+}
+
+/* Grid produtos */
+#produtos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+/* Card produto */
+.card {
+    background: #fff4e6;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(90, 46, 12, 0.25);
+    transition: 0.3s;
+    text-align: center;
+    border: 2px solid #e0b07a;
+}
+
+.card:hover {
+    transform: scale(1.03);
+}
+
+/* Imagem do produto */
+.fotoProduto {
+    width: 100%;
+    height: auto;
+    max-height: 260px;
+    object-fit: contain;
+    border-radius: 12px;
+    display: block;
+    margin: 0 auto 15px auto;
+}
+
+/* Nome produto */
+.card h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+    color: #5a2e0c;
+}
+
+/* Texto produto */
+.card p {
+    font-size: 18px;
+    margin: 6px 0;
+    color: #6b3a14;
+}
+
+/* Botões */
+button {
+    margin-top: 15px;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 10px;
+    background-color: #b87333; /* cor de casca */
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #8b4513;
+}
+
+/* Botão sair */
+#logout {
+    margin-top: 40px;
+    background-color: #6b3a14;
+}
+
+#logout:hover {
+    background-color: #4a250b;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 26px;
+    }
+
+    .card h3 {
+        font-size: 20px;
+    }
+
+    .card p {
+        font-size: 16px;
+    }
+
+    button {
+        width: 100%;
+    }
+}   

@@ -1,0 +1,115 @@
+/* Reset */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Fundo pão assado */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #f3d2a2, #d9a066, #b87333);
+    min-height: 100vh;
+}
+
+/* Container central */
+.container {
+    max-width: 750px;
+    margin: 40px auto;
+    padding: 25px;
+    text-align: center;
+    background: #fff4e6;
+    border-radius: 18px;
+    box-shadow: 0 15px 35px rgba(90,46,12,0.35);
+}
+
+/* Título */
+h1 {
+    background-color: #6b3a14;
+    color: #fff4e6;
+    padding: 18px;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+/* Subtítulos */
+h2 {
+    margin-top: 20px;
+    color: #5a2e0c;
+}
+
+/* Inputs */
+input {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border-radius: 10px;
+    border: 2px solid #e0b07a;
+    background-color: #fffaf3;
+    font-size: 16px;
+}
+
+/* Botões */
+button {
+    margin-top: 15px;
+    padding: 12px;
+    width: 100%;
+    border: none;
+    border-radius: 10px;
+    background-color: #b87333; /* casca do pão */
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #8b4513;
+}
+
+/* Lista */
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+/* Item produto */
+li {
+    background: #ffffff;
+    margin-top: 18px;
+    padding: 18px;
+    border-radius: 14px;
+    box-shadow: 0 10px 25px rgba(90,46,12,0.25);
+    text-align: center;
+}
+
+/* Imagem do produto - totalmente visível */
+li img {
+    width: 100%;
+    max-width: 220px;
+    height: auto;
+    object-fit: contain;
+    border-radius: 12px;
+    margin-bottom: 10px;
+}
+
+/* Botão sair */
+#logout {
+    margin-top: 30px;
+    background-color: #6b3a14;
+}
+
+#logout:hover {
+    background-color: #4a250b;
+}
+
+/* Responsivo */
+@media (max-width: 600px){
+    .container {
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+}
